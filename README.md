@@ -12,6 +12,8 @@ schema  ->  generate  ->  load  ->  verify  ->  clean up before go-live
 
 > Release candidate `1.0.0-rc1`. See [What it does not do yet](#what-it-does-not-do-yet) before you rely on it.
 
+##[![M8ven Score](https://m8ven.ai/badge/mcp/vinoth12345678910-data-forge-c76dwz?v=ffe5e195eef50850d9a3ed27e65c41fd)](https://m8ven.ai/mcp/vinoth12345678910-data-forge-c76dwz?s=readme)
+
 ---
 
 ## Why Data Forge
