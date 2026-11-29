@@ -1,5 +1,7 @@
 # Data Forge
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/vinoth12345678910-data-forge-c76dwz?v=ffe5e195eef50850d9a3ed27e65c41fd)](https://m8ven.ai/mcp/vinoth12345678910-data-forge-c76dwz?s=readme)
+
 **Test data that follows your business rules. Generated offline, verified independently, cleaned up safely.**
 
 Point Data Forge at a database schema. It creates rows for every table with every foreign key valid, applies the business rules you write in `forge.yml`, loads the data, checks it with a separate verify pass, and later removes exactly the rows it created.
@@ -12,7 +14,7 @@ schema  ->  generate  ->  load  ->  verify  ->  clean up before go-live
 
 > Release candidate `1.0.0-rc1`. See [What it does not do yet](#what-it-does-not-do-yet) before you rely on it.
 
-##[![M8ven Score](https://m8ven.ai/badge/mcp/vinoth12345678910-data-forge-c76dwz?v=ffe5e195eef50850d9a3ed27e65c41fd)](https://m8ven.ai/mcp/vinoth12345678910-data-forge-c76dwz?s=readme)
+
 
 ---
 
